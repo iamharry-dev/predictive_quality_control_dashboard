@@ -1,0 +1,55 @@
+═══════════════════════════════════════════════════════════════════
+   PREDICTIVE QUALITY CONTROL — BATCH PREDICTION REPORT
+═══════════════════════════════════════════════════════════════════
+
+  Report Generated: 2026-06-20 18:30:00
+  Model: GradientBoostingClassifier
+  Total Samples: 500
+
+───────────────────────────────────────────────────────────────────
+  SUMMARY
+───────────────────────────────────────────────────────────────────
+
+  Total Predictions:     500
+  Predicted Pass:        462 (92.4%)
+  Predicted Defect:       38 (7.6%)
+
+  Average Defect Probability: 18.3%
+  Max Defect Probability:     97.2%
+  Min Defect Probability:     2.1%
+
+───────────────────────────────────────────────────────────────────
+  TOP 5 HIGH-RISK PREDICTIONS
+───────────────────────────────────────────────────────────────────
+
+  Rank  Timestamp            Temp(°C)  Pressure  Vibration  Defect%
+  ────────────────────────────────────────────────────────────────
+  1     2026-06-20 14:22:05  94.2      23.1      1.18       97.2%  🚨
+  2     2026-06-20 14:22:10  91.8      21.4      1.05       94.8%  🚨
+  3     2026-06-20 14:22:15  89.5      20.8      0.98       91.3%  🚨
+  4     2026-06-20 14:22:20  88.1      19.2      0.92       87.6%  🚨
+  5     2026-06-20 14:22:25  86.7      18.5      0.85       82.1%  🚨
+
+───────────────────────────────────────────────────────────────────
+  FEATURE IMPORTANCE (Top 5)
+───────────────────────────────────────────────────────────────────
+
+  1. temperature_rolling_mean   0.342
+  2. pressure_rolling_mean      0.287
+  3. vibration_rolling_std      0.198
+  4. temperature_diff           0.102
+  5. rpm                        0.071
+
+───────────────────────────────────────────────────────────────────
+  RECOMMENDATIONS
+───────────────────────────────────────────────────────────────────
+
+  ⚠️  HIGH DEFECT RATE DETECTED
+  • Immediate inspection of production line recommended
+  • Check temperature control systems
+  • Review pressure valve calibration
+  • Schedule maintenance for vibration sensors
+
+═══════════════════════════════════════════════════════════════════
+  END OF REPORT
+═══════════════════════════════════════════════════════════════════
